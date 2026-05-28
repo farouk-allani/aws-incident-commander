@@ -1,0 +1,20 @@
+{
+  "name": "incident-commander-sample-cdk",
+  "version": "0.1.0",
+  "description": "Sample output of the AWS Incident Commander agent (illustrative).",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "diff": "cdk diff",
+    "deploy": "cdk deploy",
+    "destroy": "cdk destroy"
+  },
+  "devDependencies": {
+    "aws-cdk": "^2.0.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.140.0",
+    "constructs": "^10.0.0"
+  }
+}
